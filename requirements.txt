@@ -3,3 +3,4 @@ duckdb>=1.0.0
 pandas>=2.2.0
 tenacity>=8.2.0
 tqdm>=4.66.0
+rapidfuzz>=3.9.0
