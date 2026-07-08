@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+db/nba_stats.duckdb
+logs/
